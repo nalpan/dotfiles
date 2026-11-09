@@ -44,6 +44,7 @@ in
     ghq
     gitui
     hunk.packages.aarch64-darwin.hunk
+    leaf-markdown-viewer
     peco
     tree
     treemd
