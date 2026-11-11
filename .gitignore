@@ -1,6 +1,8 @@
+CLAUDE.local.md
 backup_*/
 result
 skills/
+
 local/**
 !local/**/
 !local/**/*.sample.json
